@@ -1,0 +1,26 @@
+# Changelog
+
+
+## master branch
+* Will include DS2413 (Issue #095) 
+* Will provide (automatically generated) WebIOPi API documentation. 
+
+## Version 0.7.1+deb02 (Wed Sep 7 22:29:16 +0900) 
+* Added MCP3424 ADC driver by Justin Miller.
+* Added I2C/SPI Analog Devices Digital Potentionmeter driver by Andreas Riegg.
+* Added I2C MCP9808 temperature sensor written by Andreas Riegg. 
+* Updated TSL2561 driver to v1.1 written by Andreas Riegg.
+* Added I2C PCA953x series IO Expander driver written by Andreas Riegg.
+* Added I2C DS1307 series and MCP7940 RTC driver written by Andreas Riegg.
+* Added I2C AT24C compatible 16-bit addressing EEPROM driver written by Andreas Riegg.
+* Added I2C HTU21D Temperature/Humidity sensors driver written by Zoltán Zörgő. 
+
+## Version 0.7.1+deb01 (Thu Sep 1 21:37:39 2016 +0900) 
+* Merged a patch for B+, Pi 2, and Pi 3 written by Keisuke Seya (doublebind).
+* Added Bosch BME280 driver written by Evil Asvachin.
+* Added DEBIAN (Raspbian) wheezy and jessie package.
+* Supported python2 >= 2.7 and python3 >= 3.2.
+* May work on zero.
+* Not supported python 2.6.
+* Not supported Raspberry Pi Model A and B (26-pin type). 
+
