@@ -1,15 +1,29 @@
 # Supported Devices
 
-Please refer to WebIOPi Device Driver Guide by Andreas Riegg; http://www.t-h-i-n-x.net/resources/WebIOPi-Driver-120.pdf, if you would like to develop a new driver.
+## Bus Interface
+* UART
+* I2C
+* SPI
+* 1-Wire
 
-## I2C
+## Analog
 
-### BME280 temperature/humidity/pressure sensors
-Added Bosch BME280 (temperature, humidity, and pressure) sensors driver written by Evil Asvachin (https://mrevil.asvachin.eu/).
-Plase refer to https://groups.google.com/d/msg/webiopi/_m71a-AdF8I/Ju_FJ8s4BQAJ or https://mrevil.asvachin.eu/electronics/weather_station/ for the original resources.
+## Digital
 
-### MCP9808 temperature sensor
-Added Microchip MCP9808 high accuracy I2C temperature sensor driver written by Andreas Riegg. Please refer to https://groups.google.com/d/topic/webiopi/Jv4bw9IL-w4/discussion for the original resources.
+## Sensors
+
+ | Name   | Bus | Descriptions                               | Author(s)      | Link      |
+ | ---    | --- | ---                                        | ---            | --- |
+ | BMP085 | I2C | Temperature, Humidity, and Pressure sensors| Evil Asvachin  | [Evil's HP](https://mrevil.asvachin.eu/electronics/weather_station/) |
+ | MCP9808| I2C | Temperature sensor                         | Andreas Riegg  | [Forum](https://groups.google.com/d/topic/webiopi/Jv4bw9IL-w4/discussion) |
+ | HT21D  | I2C | Temperature and Humidity sensors           | Zoltán Zörgő   | [trouch](http://webiopi.trouch.com/issues/92/) |
+
+## Hats
+
+## RTC
+
+## Memory
+
 
 ### MCP3424 ADC driver
 Added Microchip MC3424 ADC driver written by Justin Miller. Please refer to https://groups.google.com/d/topic/webiopi/v8xuijB8yyk/discussion for the original resources.
@@ -28,9 +42,6 @@ Added DS1307, DS1337, DS1338, DS3231 and MCP7940 RTC driver written by Andreas R
 ### AT24C compatible 16-bit addressing EEPROM driver 
 Added AT24C copatible 16-bit addressing EEPROM driver written by Andreas Riegg. Please refer to http://webiopi.trouch.com/issues/132/ for the original resources.
 
-### HTU21D Temperature/Humidity sensors
-Added HTU21D temperature/humidity sensors driver written by Zoltán Zörgő. Please refer to http://webiopi.trouch.com/issues/92/ for original resources.
-
 
 ## SPI
 
@@ -43,4 +54,7 @@ Added Analog Devices Digital Potentionmeter driver written by Andreas Riegg.
 Added Analog Devices Digital Potentionmeter driver written by Andreas Riegg.
 
 * Supported: AD5204DC, AD5161DC, AD5263DC, AD5290DC, AD8403DC
+
+# for Developers
+Please refer to WebIOPi Device Driver Guide by Andreas Riegg; http://www.t-h-i-n-x.net/resources/WebIOPi-Driver-120.pdf, if you would like to develop a new driver.
 
