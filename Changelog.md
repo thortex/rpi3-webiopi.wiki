@@ -2,8 +2,10 @@
 
 
 ## master branch
+* [Issue #094](http://webiopi.trouch.com/issues/94/) [New/open] - Add DAC reference gain support -> Closed.
 * Will include DS2413 (Issue #095) 
-* Will provide (automatically generated) WebIOPi API documentation. 
+* Provides [doxygen-generated Yet Another WebIOPi+ API documentation](https://thortex.github.io/rpi3-webiopi/html/)
+
 
 ## Version 0.7.1+deb02 (Wed Sep 7 22:29:16 +0900) 
 * Added MCP3424 ADC driver by Justin Miller.
