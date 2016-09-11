@@ -20,6 +20,7 @@
 | Name   | Bus | Descriptions                               | Author(s)      | Link |
 | ---    | --- | ---                                        | ---            | --- |
 | PCA953X<br>PCA9555 | I2C | PCA953X seriesIO Expander | Andreas Riegg | [trouch](http://webiopi.trouch.com/issues/122/) |
+| DS2408 | 1-Wire | 1-Wire 8-Channel Addressable Switch | Andreas Riegg  | [truch](http://webiopi.trouch.com/issues/95/) |
 
 
 ## Sensors
