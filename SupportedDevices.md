@@ -19,7 +19,8 @@
 
 | Name   | Bus | Descriptions                               | Author(s)      | Link |
 | ---    | --- | ---                                        | ---            | --- |
-| PCA953X<br>PCA9555 | I2C | PCA953X seriesIO Expander | Andreas Riegg | [trouch](http://webiopi.trouch.com/issues/122/) |
+| PCA9530 | I2C | 2-bit I2C-bus LED dimmer | Andreas Riegg | [trouch](http://webiopi.trouch.com/issues/104/) |
+| PCA9535<br>PCA9555 | I2C | PCA953X seriesIO Expander | Andreas Riegg | [trouch](http://webiopi.trouch.com/issues/122/) |
 | PCA9698 | I2C | 40-bit Fm+ I2C-bug advanced I/O port | Andreas Riegg | [trouch](http://webiopi.trouch.com/issues/103/) |
 | DS2408 | 1-Wire | 1-Wire 8-Channel Addressable Switch | Andreas Riegg  | [trouch](http://webiopi.trouch.com/issues/95/) |
 
