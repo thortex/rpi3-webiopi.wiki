@@ -5,7 +5,8 @@
 * [Issue #094](http://webiopi.trouch.com/issues/94/) Add DAC reference gain support -> Closed.
 * [Issue #095](http://webiopi.trouch.com/issues/95/) New driver for DS2413 added and updated version of DS2408 driver available -> Closed.
 * [Issue #100](http://webiopi.trouch.com/issues/100/) Patch for percent-encoded URL's -> Closed.
-* [Issue #103](http://webiopi.trouch.com/issues/103/) - Driver for PCA9698 available -> Closed.
+* [Issue #103](http://webiopi.trouch.com/issues/103/) Driver for PCA9698 available -> Closed.
+* [Issue #104](http://webiopi.trouch.com/issues/103/) Driver for PCA9530 available -> Closed.
 * Provides [doxygen-generated Yet Another WebIOPi+ API documentation](https://thortex.github.io/rpi3-webiopi/html/)
 
 
