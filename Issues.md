@@ -7,6 +7,7 @@
 * Issue #090 [New/open] - TSL2561 sensor lux value not changing -> Closed by Andreas. 
 * Issue #091 [New/open] - New Device: BMP180 -> Closed by Andreas.
 * Issue #092 [New/open] - Support for HTU21D -> Closed by Zoltan&Andreas.
+# Issue #095 [New/open] - New driver for DS2413 added and updated version of DS2408 driver available -> Closed by Andreas.
 
 ## Open
 
