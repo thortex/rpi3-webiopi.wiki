@@ -2,7 +2,8 @@
 
 
 ## master branch
-* [Issue #094](http://webiopi.trouch.com/issues/94/) [New/open] - Add DAC reference gain support -> Closed.
+* [Issue #094](http://webiopi.trouch.com/issues/94/) Add DAC reference gain support -> Closed.
+* [Issue #095](http://webiopi.trouch.com/issues/95/) New driver for DS2413 added and updated version of DS2408 driver available -> Closed.
 * Will include DS2413 (Issue #095) 
 * Provides [doxygen-generated Yet Another WebIOPi+ API documentation](https://thortex.github.io/rpi3-webiopi/html/)
 
