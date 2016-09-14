@@ -2,6 +2,8 @@
 
 
 ## master branch
+
+## Version 0.7.1+deb03 (Thu Sep 15 07:50:00 +0900) 
 * [Issue #094](http://webiopi.trouch.com/issues/94/) Add DAC reference gain support -> Closed.
 * [Issue #095](http://webiopi.trouch.com/issues/95/) New driver for DS2413 added and updated version of DS2408 driver available -> Closed.
 * [Issue #100](http://webiopi.trouch.com/issues/100/) Patch for percent-encoded URL's -> Closed.
