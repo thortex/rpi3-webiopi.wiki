@@ -4,7 +4,7 @@
 ## master branch
 * [Issue #136](http://webiopi.trouch.com/issues/136/) PiFaceDigital driver has missing close() method -> Closed.
 * [Close github:#13] An error occurrs, if a REST client doesn't send User-Agent HTTP header.
-# [Close github:#1] debuild lintian error: privacy-breach-google-adsense #1 
+* [Close github:#1] debuild lintian error: privacy-breach-google-adsense #1 
 
 ## Version 0.7.1+deb03 (Thu Sep 15 07:50:00 +0900) 
 * [Issue #094](http://webiopi.trouch.com/issues/94/) Add DAC reference gain support -> Closed.
