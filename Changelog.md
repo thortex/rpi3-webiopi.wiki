@@ -8,6 +8,7 @@
 * [Issue #103](http://webiopi.trouch.com/issues/103/) Driver for PCA9698 available -> Closed.
 * [Issue #104](http://webiopi.trouch.com/issues/104/) Driver for PCA9530 available -> Closed.
 * [Issue #115](http://webiopi.trouch.com/issues/105/) Missing device name info in webiopi.js for PiFaceDigital -> Closed.
+* [Issue #097](http://webiopi.trouch.com/issues/97/) AttributeError: ‘module’ object has no attribute ‘GPIO’ -> Closed.
 * Provides [doxygen-generated Yet Another WebIOPi+ API documentation](https://thortex.github.io/rpi3-webiopi/html/)
 
 
