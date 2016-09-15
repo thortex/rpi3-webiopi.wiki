@@ -1,14 +1,20 @@
 # How to Build Your Own WebIOPi+ debian Package
 
-First, install debian package management development files.
+First of all, clone the repository:
 
+     git clone https://github.com/thortex/rpi3-webiopi.git
+     cd rpi3-webiopi
+
+Second, install debian package management development files:
+
+     cd dev
      01_setup-required-packages.sh 
 
-Second, install python setup tools and development files.
+Third, install python setup tools and development files:
 
      03_install_python_dev.sh
 
-Third, execute the following shell script to build package.
+Forth, execute the following shell script to build package:
 
      10_make_deb.sh
 
