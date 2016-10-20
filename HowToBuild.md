@@ -8,15 +8,15 @@ First of all, clone the repository:
 Second, install debian package management development files:
 
      cd dev
-     01_setup-required-packages.sh 
+     ./01_setup-required-packages.sh 
 
 Third, install python setup tools and development files:
 
-     03_install_python_dev.sh
+     ./03_install_python_dev.sh
 
 Forth, execute the following shell script to build package:
 
-     10_make_deb.sh
+     ./10_make_deb.sh
 
 Finally, you can install WebIOPi+ debian package by typing the following command:
 
