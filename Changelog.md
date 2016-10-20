@@ -2,6 +2,7 @@
 
 
 ## master branch
+* [Close][enhancement] #30 Hardware PWM
 * [Close][bug] #27 PWM output does not work closed by RemiSlv
 * [Close][bug] #26 RPi Model B (Rev:000d) has 40-pin GPIO
 * [Close][bug] #2 User cannot select python2 or python3 for webiopi service
@@ -12,7 +13,6 @@
 * [Close][bug] #14 'module' object has no attribute 'GPIO' jessie python 2.7
 * [Close][bug] #15 Issue #097 [New/open] - AttributeError: ‘module’ object has no attribute ‘GPIO'
 * [Close][bug] #12 my solution for RPI3 WebIOPi - ERROR - global name 'GPIO' is not defined fixed
-
 
 ## Version 0.7.1+deb03 (Thu Sep 15 07:50:00 +0900) 
 * [Issue #094](http://webiopi.trouch.com/issues/94/) Add DAC reference gain support -> Closed.
