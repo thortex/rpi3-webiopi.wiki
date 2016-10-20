@@ -1,7 +1,7 @@
 # Changelog
 
 
-## master branch
+## Version 0.7.1+deb04 (Fri Oct 21 07:27:00 +0900) 
 * [Close][enhancement] #30 Hardware PWM
 * [Close][bug] #27 PWM output does not work closed by RemiSlv
 * [Close][bug] #26 RPi Model B (Rev:000d) has 40-pin GPIO
