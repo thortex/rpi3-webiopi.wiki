@@ -30,7 +30,7 @@ If you want install WebIOPi+ for python3, install python3-webiopi package:
 # Uninstallation
 
      sudo dpkg --purge python2-webiopi
-or
+and/or
 
      sudo dpkg --purge python3-webiopi
 
