@@ -27,9 +27,11 @@ If you want install WebIOPi+ for python3, install python3-webiopi package:
      sudo dpkg -i ~/build.webiopi/python3-webiopi*.deb
      webiopi-select-python 3.2  # or 2, 3, 3.4, ""
 
-# Un-installation
+# Uninstallation
 
      sudo dpkg --purge python2-webiopi
 or
+
      sudo dpkg --purge python3-webiopi
+
 
