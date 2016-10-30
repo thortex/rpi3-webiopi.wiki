@@ -8,3 +8,4 @@ Welcome to the Yet Another WebIOPi wiki!
 * [API Reference](https://thortex.github.io/rpi3-webiopi/)
 * [HowToBuild](HowToBuild)
 * [Supported RPis](RPis)
+* [Before Reporting a bug](ReportBug)
