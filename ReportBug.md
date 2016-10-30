@@ -1,5 +1,5 @@
 
-Please report a bug/issue with the following commands log messages:
+Please report a bug/issue with the following command log messages:
 
      ps aux | grep webiopi | grep -v grep
      egrep -v ' (DEBUG|INFO) ' /var/log/webiopi | tail -100
