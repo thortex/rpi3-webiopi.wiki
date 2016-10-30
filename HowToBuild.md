@@ -22,6 +22,8 @@ Finally, you can install WebIOPi+ debian package by typing the following command
 
      sudo dpkg -i ~/build.webiopi/python2-webiopi*.deb
 
+Note that remove official WebIOPi python codes/modules/eggs from your system before installing Yet Another WebIOPi+ debian package. You can install either the official WebIOPi or YA-WebIOPi+.
+
 If you want install WebIOPi+ for python3, install python3-webiopi package:
 
      sudo dpkg -i ~/build.webiopi/python3-webiopi*.deb
