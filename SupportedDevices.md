@@ -10,16 +10,16 @@
 
 | Name    | Bus | Descriptions                               | Author(s)      | Link |
 | ---     | --- | ---                                        | ---            | --- |
-| ADS1014 <br> ADS1015 <br> ADS1114 <br> ADS1115 | I2C | ADC driver | Eric PTAK | http://webiopi.trouch.com/ADS1000.html |
-| MCP3004 <br> MCP3008 <br> MCP3204 <br> MCP3208 | SPI | ADC | Eric PTAK | http://webiopi.trouch.com/MCP3000.html |
-| MCP4725 | I2C | DAC | Eric PTAK | http://webiopi.trouch.com/MCP4725.html |
-| MCP4921 <br> MCP4922 | SPI | DAC | Eric PTAK | http://webiopi.trouch.com/MCP492x.html |
-| PCA9685 | I2C | PWM | Eric PTAK | http://webiopi.trouch.com/PCA9685.html |
+| ADS1014 <br> ADS1015 <br> ADS1114 <br> ADS1115 | I2C | ADC driver | Eric PTAK | [trouch](http://webiopi.trouch.com/ADS1000.html) |
+| MCP3004 <br> MCP3008 <br> MCP3204 <br> MCP3208 | SPI | ADC | Eric PTAK | [trouch](http://webiopi.trouch.com/MCP3000.html) |
+| MCP4725 | I2C | DAC | Eric PTAK | [trouch](http://webiopi.trouch.com/MCP4725.html) |
+| MCP4921 <br> MCP4922 | SPI | DAC | Eric PTAK | [trouch](http://webiopi.trouch.com/MCP492x.html) |
+| PCA9685 | I2C | PWM | Eric PTAK | [trouch](http://webiopi.trouch.com/PCA9685.html) |
 | MCP3424 | I2C | ADC driver | Justin Miller | [Forum](https://groups.google.com/d/topic/webiopi/v8xuijB8yyk/discussion) |
 | AD5161I<br>AD5241<br>AD5242<br>AD5243<br>AD5245<br>AD5246<br> AD5247<br> AD5248<br> AD5263I<br> AD5280<br> AD5282  | I2C | Potentionmeter | Andreas Riegg | [Forum](https://groups.google.com/d/topic/webiopi/8NvzHB-4s98/discussion) |
 | AD5160<br> AD5161S<br> AD5162<br> AD5165<br> AD5200<br> AD5201<br> AD5204<br> AD5206<br> AD5263S<br> AD5290<br> AD8400<br> AD8402<br> AD8403 | SPI | Potentionmeter | Andreas Riegg | |
 | AD5204DC<br> AD5161DC<br> AD5263DC<br> AD5290DC<br> AD8403DC | SPI | AD5204 family Potentionmeter | Andreas Riegg | |
-f
+
 ## Digital
 
 | Name   | Bus | Descriptions                               | Author(s)      | Link |
