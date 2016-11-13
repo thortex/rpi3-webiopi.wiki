@@ -26,7 +26,7 @@
 | ---    | --- | ---                                        | ---            | --- |
 | DS2408 | 1-Wire | 8-channels Addressable Switch | Stuart Marsden | [trouch](http://webiopi.trouch.com/DS2408.html) |
 | MCP23008 <br> MCP23009 <br> MCP23017 <br> MCP23018 | I2C | I/O Expander | Eric PTAK | [trouch](http://webiopi.trouch.com/MCP230xx.html) |
-| MCP23S08 <br> MCP23S09 <br> MCP23S17 <br> MCP23S18 | SPI | I/O Expander | Eric PTAK [trouch](http://webiopi.trouch.com/MCP23Sxx.html) |
+| MCP23S08 <br> MCP23S09 <br> MCP23S17 <br> MCP23S18 | SPI | I/O Expander | Eric PTAK | [trouch](http://webiopi.trouch.com/MCP23Sxx.html) |
 | PCF8574 | I2C | I/O Expander | Eric PTAK | [trouch](http://webiopi.trouch.com/PCF8574.html) |
 | PCA9530 | I2C | 2-bit I2C-bus LED dimmer | Andreas Riegg | [trouch](http://webiopi.trouch.com/issues/104/) |
 | PCA9535<br>PCA9555 | I2C | PCA953X seriesIO Expander | Andreas Riegg | [trouch](http://webiopi.trouch.com/issues/122/) |
