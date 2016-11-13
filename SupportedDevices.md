@@ -24,6 +24,10 @@
 
 | Name   | Bus | Descriptions                               | Author(s)      | Link |
 | ---    | --- | ---                                        | ---            | --- |
+| DS2408 | 1-Wire | 8-channels Addressable Switch | Stuart Marsden | [trouch](http://webiopi.trouch.com/DS2408.html) |
+| MCP23008 <br> MCP23009 <br> MCP23017 <br> MCP23018 | I2C | I/O Expander | Eric PTAK | [trouch](http://webiopi.trouch.com/MCP230xx.html) |
+| MCP23S08 <br> MCP23S09 <br> MCP23S17 <br> MCP23S18 | SPI | I/O Expander | Eric PTAK [trouch](http://webiopi.trouch.com/MCP23Sxx.html) |
+| PCF8574 | I2C | I/O Expander | Eric PTAK | [trouch](http://webiopi.trouch.com/PCF8574.html) |
 | PCA9530 | I2C | 2-bit I2C-bus LED dimmer | Andreas Riegg | [trouch](http://webiopi.trouch.com/issues/104/) |
 | PCA9535<br>PCA9555 | I2C | PCA953X seriesIO Expander | Andreas Riegg | [trouch](http://webiopi.trouch.com/issues/122/) |
 | PCA9698 | I2C | 40-bit Fm+ I2C-bug advanced I/O port | Andreas Riegg | [trouch](http://webiopi.trouch.com/issues/103/) |
@@ -34,11 +38,17 @@
 
 | Name   | Bus | Descriptions                               | Author(s)      | Link |
 | ---    | --- | ---                                        | ---            | --- |
-| BMP085 | I2C | Temperature, Humidity, and Pressure sensors| Evil Asvachin  | [Evil's HP](https://mrevil.asvachin.eu/electronics/weather_station/) |
+| BMP085 <br> BMP180 | I2C | Pressure and Temperature Sensors | Eric PTAK | [trouch](http://webiopi.trouch.com/BMP085.html) | 
+| DS1822 <br> DS1825 <br> DS18B20 <br> DS18S20 <br> DS28EA00 | 1-Wire | Temperature sensors | Eric PTAK | [trouch](http://webiopi.trouch.com/OneWireTemp.html) | 
+| TMP75 <br> TMP102 <br> TMP275 | I2C | Temperature sensor | Eric PTAK | [trouch](http://webiopi.trouch.com/TMPXXX.html) |
+| TSL2561 | I2C | Luminosity sensor | Andreas Riegg | [trouch](http://webiopi.trouch.com/TSL2561.html) |
+| TSL4531 | I2C | Luminosity sensor | Andreas Riegg | [trouch](http://webiopi.trouch.com/TSL4531.html) |
+| VCNL4000 | I2C | Luminosity and Distance sensor with IR | Andreas Riegg | [trouch](http://webiopi.trouch.com/VCNL4000.html) |
+| BME280 | I2C | Temperature, Humidity, and Pressure sensors| Evil Asvachin  | [Evil's HP](https://mrevil.asvachin.eu/electronics/weather_station/) |
 | MCP9808| I2C | Temperature sensor                         | Andreas Riegg  | [Forum](https://groups.google.com/d/topic/webiopi/Jv4bw9IL-w4/discussion) |
 | HT21D  | I2C | Temperature and Humidity sensors           | Zoltán Zörgő   | [trouch](http://webiopi.trouch.com/issues/92/) |
 
-## Hats
+## Hats / Expansion Boards
 
 | Name   | Bus | Descriptions                               | Author(s)      | Link |
 | ---    | --- | ---                                        | ---            | --- |
