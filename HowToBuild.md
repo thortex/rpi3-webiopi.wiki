@@ -34,7 +34,7 @@ If you want install WebIOPi+ for python3, install python3-webiopi package:
      sudo systemctl daemon-reload
      sudo systemctl restart webiopi
 
-Note that python3-webiopi package only includes a native c library and python module scripts without htdocs, init, systemd, and etc.).
+Note that python3-webiopi package only includes a native c library and python module scripts without htdocs, init, systemd, and etc.
 Even if you only use python3, you have to install python2-webiopi package to work proper.
 
 # Uninstallation
