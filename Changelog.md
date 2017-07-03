@@ -1,5 +1,15 @@
 # Changelog
 
+## Version 0.7.1+deb05 (Tue July 4 08:03:00 +0900)
+* #44 (CoAP multicast over wireless network interferes with def loop()) by sumghai was closed on 31 Dec 2016.
+* #32 (Error while trying to install bug) by steven6282 was closed on 13 Nov 2016.
+* #38 (Memory leaks in native GPIO library. bug) by thortex was closed on 5 Nov 2016.
+* #37 (Diagnotic tool for bug reporting enhancement) by thortex was closed on 1 Nov 2016.
+* #35 (Adding debugging log message ouptuts by calling syslog enhancement) by thortex was closed on 31 Oct 2016.
+* #34 (Compile warning in native c source files bug) by thortex was closed on 31 Oct 2016.
+* #25 (GPIO internal pull up/down register setting via web browser enhancement) by thortex was closed on 21 Oct 2016.
+
+
 
 ## Version 0.7.1+deb04 (Fri Oct 21 07:27:00 +0900) 
 * [Close][enhancement] #30 Hardware PWM
