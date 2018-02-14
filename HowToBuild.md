@@ -13,6 +13,7 @@ create an old archive file including original files into the ~/webiopi.old.tbz, 
 
 First of all, clone the repository:
 
+     sudo apt-get install git # if you don't have git yet.
      git clone https://github.com/thortex/rpi3-webiopi.git
      cd rpi3-webiopi
 
